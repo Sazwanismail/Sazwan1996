@@ -23,7 +23,7 @@
     "@felte/validator-zod": "^1.0.18",
     "@fontsource/fira-sans": "^5.2.7",
     "@prettier/plugin-oxc": "^0.0.4",
-    "@solid-primitives/clipboard": "^1.6.2",
+    "@solid-primitives/clipboard": "^1.6.4",
     "@solid-primitives/context": "^0.3.2",
     "@solid-primitives/event-listener": "^2.4.3",
     "@solid-primitives/i18n": "^2.2.1",
